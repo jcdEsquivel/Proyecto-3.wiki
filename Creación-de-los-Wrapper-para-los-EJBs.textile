@@ -1,8 +1,7 @@
 Pasos para crear los objetos wrapper editables para EJB. Esto para mantener el contenido de los EJB limpio.
 
 ***
-
-## Pasos a seguir:
+Pasos a seguir:
 
 1. En la carpeta src/main/java, paquete com.treeseed.ejbWrapper crear una clase llamada "[_nombreDeEJB_]Wrapper" 
 2. Ingresar el siguiente código:
