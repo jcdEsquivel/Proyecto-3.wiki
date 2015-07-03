@@ -1,16 +1,17 @@
 Pasos para crear los objetos wrapper editables para JPA. Esto para mantener el contenido de los JPA limpio.
 
 ***
-Pasos a seguir:
+# Pasos a seguir:
 
-1. En la carpeta src/main/java, paquete com.treeseed.ejbWrapper crear una clase llamada "[_nombreDeJPA_]Wrapper" 
-2. Ingresar el siguiente código:
+*1. En la carpeta src/main/java, paquete com.treeseed.ejbWrapper crear una clase llamada "[_nombreDeJPA_]Wrapper" 
+
+*2. Ingresar el siguiente código (clase debe ser publica):
 
 <pre><code>package com.treeseed.JPAWrapper;
 
 import com.treeseed.ejb.[nombreDeJPA];
 
-class [nombreDeJPA]Wrapper {
+public class [nombreDeJPA]Wrapper {
 
     private [nombreDeJPA] wrapperObject;
 
@@ -18,5 +19,27 @@ class [nombreDeJPA]Wrapper {
 
 
 
-3. Marcar el nombre del objeto.
-4. En el Menú de arriba ir a "Source" -->  "Generate Delegate Methods"
+*3. Marcar el nombre del objeto.
+
+*4. En el Menú de arriba ir a "Source" -->  "Generate Getters and Setters"
+
+*5. En el Menú de arriba ir a "Source" -->  "Generate Constructor from Superclass"
+Agregar la siguiente linea al constructor:
+
+<pre><code>setWrapperObject(new [nombreDeJPA]());</code></pre>
+
+quedando así:
+
+<pre><code>public [nombreDeJPA]Wrapper() {
+		super();
+		setWrapperObject(new [nombreDeJPA]());
+	}</code></pre>
+
+*6. Crear otro constructor el cual quedaría:
+
+ <pre><code>public [nombreDeJPA]Wrapper([nombreDeJPA] [nombreDeJPA(variable)]) {
+		super();
+		setWrapperObject([nombreDeJPA(variable)]);
+	}</code></pre>
+
+*7. En el Menú de arriba ir a "Source" -->  "Generate Delegate Methods"
