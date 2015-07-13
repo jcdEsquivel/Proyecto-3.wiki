@@ -1,0 +1,24 @@
+# Para divs específicos
+
+
+<pre><code><div ng-if="currentUser">Welcome, {{ currentUser.name }}</div>
+<div ng-if="isAuthorized(userRoles.nonprofit)">Solo nonprofit.</div>
+<div ng-if="isAuthorized(userRoles.donor)">Solo donor.</div>
+<div ng-if="isAuthorized(userRoles.guest)">Solo guest.</div></code></pre>
+
+Tambien se pueden usar ng-if con ors(||) y ands (&&).
+
+# Para paginas enteras
+Esto se hace en el config
+
+<pre><code>.state('treeSeed.index',{
+	url : 'index',
+        templateUrl : 'layouts/pages/index.html',
+        controller : 'indexController',	
+        data : {
+                authorizedRoles : [
+				USER_ROLES.donor,
+                                USER_ROLES.guest,
+				USER_ROLES.nonprofit ]
+               }
+})</code></pre>
