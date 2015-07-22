@@ -1,7 +1,7 @@
 Pasos para crear los objetos wrapper editables para JPA. Esto para mantener el contenido de los JPA limpio.
 
 ***
-# Pasos a seguir:
+Pasos a seguir:
 
 *1. En la carpeta src/main/java, paquete com.treeseed.ejbWrapper crear una clase llamada "[_nombreDeJPA_]Wrapper" 
 
