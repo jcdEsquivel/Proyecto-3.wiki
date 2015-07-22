@@ -1,0 +1,31 @@
+#Instalar PlugIn:
+
+***
+
+* Guardar todos los archivo ya que hay que reiniciar el STS despues de instalar
+* Ir a Help -> Install new software 
+* En el campo "Work with" ingresar:
+
+<pre><code>http://jautodoc.sourceforge.net/update/</code></pre>
+
+* Dar click boton Add.. Poner nombre:
+
+<pre><code>Javadoc Generator</code></pre>
+
+* Dar click boton Next y luego Finish
+* Reiniciar App.
+
+
+***
+
+
+# Como usar:
+
+
+***
+
+* Dar click derecho sobre el nombre del metodo
+* Ir a JAvadoc -> Add Javadoc
+* Modificar lo que alla que modificar
+
+Para mas información : "JAutodoc - Eclipse Plugin":http://jautodoc.sourceforge.net/
