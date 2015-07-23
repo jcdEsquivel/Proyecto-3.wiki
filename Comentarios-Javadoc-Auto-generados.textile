@@ -1,7 +1,5 @@
 #Instalar PlugIn:
 
-***
-
 * Guardar todos los archivo ya que hay que reiniciar el STS despues de instalar
 * Ir a Help -> Install new software 
 * En el campo "Work with" ingresar:
@@ -22,9 +20,14 @@
 # Como usar:
 
 
-***
-
 * Dar click derecho sobre el nombre del metodo
+* Ir a JAvadoc -> Add Javadoc
+* Modificar lo que alla que modificar
+
+
+Ó
+
+* Dar click derecho sobre el archivo
 * Ir a JAvadoc -> Add Javadoc
 * Modificar lo que alla que modificar
 
